@@ -1,0 +1,6 @@
+{
+  "name": "Hajri Attendance",
+  "description": "A high-fidelity modern Hajri (attendance) tracking app for teachers and students. Features easy single-tap marking, class management, CSV/PDF exporting, offline storage, search, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
